@@ -7,6 +7,15 @@ header .top {
   color: black;
   display: flex;
   justify-content: center;
+  align-items: center;
+  position: relative;
+  min-height: 45px;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+header .top p {
+  margin: 10px;
 }
 
 header .top a {
@@ -19,39 +28,57 @@ header .top a:hover {
 }
 
 header .top i {
-  position: relative;
-  left: 470px;
-  top: 17px;
+  position: absolute;
+  right: 25px;
+  cursor: pointer;
 }
 
 nav {
   display: flex;
-  justify-content: space-evenly;
-  background-color: #ffd502;
-  height: 80px;
+  justify-content: space-between;
   align-items: center;
+  background-color: #ffd502;
+  min-height: 80px;
+  padding: 0 4%;
+  gap: 25px;
   font-family: sans-serif;
 }
 
 nav .logo img {
   height: 50px;
-  border: 2px solid blue;
+  display: block;
 }
 
-a {
+.box{
+  display: flex;
+}
+
+nav .box a {
   text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 20px;
 }
 
-nav a:hover {
+nav .box a:hover {
   cursor: pointer;
+  background: #d7be42;
 }
 
 nav .black-friday {
   background-color: #fffdf0;
-  padding: 10px;
+  padding: 10px 16px;
   border-radius: 25px;
   color: #bd0000;
   font-weight: 600;
+  white-space: nowrap;
+  margin-left: 10px;
 }
 
 nav .black-friday:hover {
@@ -63,7 +90,9 @@ nav .black-friday:hover {
 .search {
   display: flex;
   align-items: center;
-  width: 290px;
+  flex: 1;
+  max-width: 290px;
+  min-width: 100px;
   height: 42px;
   border: 1px solid #d6d6d6;
   border-radius: 25px;
@@ -73,15 +102,16 @@ nav .black-friday:hover {
 
 .search input {
   width: 100%;
+  min-width: 0;
   border: none;
   outline: none;
   font-size: 15px;
   background: transparent;
 }
 
-.search span {
-  font-size: 25px;
-  cursor: pointer;
+.sign-up {
+  white-space: nowrap;
+  font-size: 15px;
 }
 
 .sign-up:hover {
@@ -91,9 +121,68 @@ nav .black-friday:hover {
 
 .icons {
   display: flex;
-  gap: 20px;
+  align-items: center;
+  gap: 15px;
+  white-space: nowrap;
+}
+
+.icons i:hover {
+  cursor: pointer;
 }
 
 .icons span {
   font-size: 15px;
+}
+
+.main-pic {
+  width: 100%;
+  max-width: 1240px;
+  height: 350px;
+  background-image: url("bg.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-in {
+  border: 2px solid white;
+  padding: 40px 20px 20px 20px;
+}
+
+.main-in p {
+  font-family: "Cera Pro";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22.68px;
+  color: rgb(255, 255, 255);
+}
+
+.main-in .btns {
+  display: flex;
+  width: fit-content;
+  gap: 30px;
+  position: relative;
+  margin: 20px auto;
+}
+
+.main-in .btns i {
+  font-size: 10px;
+}
+
+.btn1,
+.btn2 {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  font-family: "Cera Pro";
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: rgb(20, 20, 20);
 }

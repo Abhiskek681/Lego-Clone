@@ -1,5 +1,17 @@
+@font-face {
+  font-family: "Cera Pro";
+  src: url("./fonts/FONTSPRING-DEMO-CERAPRO-REGULAR.OTF") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
 body {
+  font-family: "Cera Pro";
   margin: 0;
+}
+
+.font {
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 header .top {
@@ -10,7 +22,6 @@ header .top {
   align-items: center;
   position: relative;
   min-height: 45px;
-  font-family: sans-serif;
   font-size: 14px;
 }
 
@@ -41,7 +52,6 @@ nav {
   min-height: 80px;
   padding: 0 4%;
   gap: 25px;
-  font-family: sans-serif;
 }
 
 nav .logo img {
@@ -49,7 +59,7 @@ nav .logo img {
   display: block;
 }
 
-.box{
+.box {
   display: flex;
 }
 
@@ -68,7 +78,7 @@ nav .box a {
 
 nav .box a:hover {
   cursor: pointer;
-  background: #d7be42;
+  background: #ffdf42;
 }
 
 nav .black-friday {
@@ -110,7 +120,6 @@ nav .black-friday:hover {
 }
 
 .sign-up {
-  white-space: nowrap;
   font-size: 15px;
 }
 
@@ -138,21 +147,23 @@ nav .black-friday:hover {
   width: 100%;
   max-width: 1240px;
   height: 350px;
-  background-image: url("bg.webp");
+  background-image: url("Pics/bg.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-
+  margin: 0px auto;
   color: white;
   display: flex;
   justify-content: center;
   text-align: center;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 .main-in {
-  border: 2px solid white;
-  padding: 40px 20px 20px 20px;
+  padding: 60px 20px 20px 20px;
+}
+
+.main-in h1 {
+  font-size: 38px;
 }
 
 .main-in p {
@@ -162,27 +173,216 @@ nav .black-friday:hover {
   line-height: 22.68px;
   color: rgb(255, 255, 255);
 }
-
-.main-in .btns {
-  display: flex;
-  width: fit-content;
-  gap: 30px;
-  position: relative;
-  margin: 20px auto;
-}
-
 .main-in .btns i {
-  font-size: 10px;
+  font-size: 11px;
+  margin-left: 8px;
+  vertical-align: middle;
 }
 
-.btn1,
-.btn2 {
-  padding: 10px;
-  border-radius: 20px;
+.main-in .btn {
+  padding: 10px 18px;
+  border-radius: 25px;
   border: none;
-  font-family: "Cera Pro";
   font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  background-color: white;
+  color: rgb(20, 20, 20);
+  cursor: pointer;
+}
+
+.main-in .btn:hover {
+  background-color: rgb(200, 200, 200);
+}
+
+.featured {
+  height: fit-content;
+  width: 100%;
+  margin: 30px auto;
+  box-sizing: border-box;
+  max-width: 1190px;
+}
+
+.featured h1 {
+  text-align: center;
+  font-size: 28.3504px;
+  font-weight: 700;
+  line-height: 38.2731px;
+  color: rgb(20, 20, 20);
+}
+
+.featured #featured {
+  font-size: 19.4113px;
+  font-weight: 700;
+  line-height: 29.1169px;
+  color: rgba(0, 0, 0, 0.83);
+  padding-bottom: 7px;
+  border-bottom: 4px solid black;
+}
+
+.featured h3 {
+  font-size: 19.4113px;
+  font-weight: 700;
+  line-height: 29.1169px;
+  color: rgba(139, 139, 139, 0.83);
+}
+
+.featured h3:hover {
+  color: rgba(0, 0, 0, 0.83);
+  padding-bottom: 7px;
+  border-bottom: 4px solid black;
+}
+
+.featured .headings {
+  display: flex;
+  gap: 20px;
+}
+.cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 20px;
+  margin: 0 auto;
+}
+
+.cards::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: 0 0 230px;
+  height: 370px;
+  margin-bottom: 100px;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid rgb(218, 216, 216);
+  position: relative;
+}
+
+.icons {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  color: rgb(20, 20, 20);
+}
+
+.icons-in {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 21px;
+  color: rgb(20, 20, 20);
+}
+
+.yellow {
+  color: #fac400;
+}
+
+.card .name {
+  font-family: "Cera Pro";
+  font-size: 13px;
   font-weight: 500;
   line-height: 24px;
   color: rgb(20, 20, 20);
+  margin-top: 7px;
+}
+
+.card .name:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.card .price {
+  font-family: "Cera Pro";
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+  color: rgb(20, 20, 20);
+  margin-top: 8px;
+}
+
+.card .buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.card .buttons .btn1 {
+  flex: 1;
+  font-size: 12px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  gap: 10px;
+  background-color: #f47d20;
+  border-radius: 20px;
+  padding: 10px;
+  height: fit-content;
+}
+
+.card .buttons .btn2 {
+  height: fit-content;
+  font-size: 12px;
+  width: 40px;
+  flex-shrink: 0;
+  text-align: center;
+  padding: 10px 0;
+  background-color: #f2f2f2;
+  border-radius: 50%;
+}
+
+.card .buttons .btn1:hover {
+  background-color: #d47024;
+  cursor: pointer;
+}
+
+.card .buttons .btn2:hover {
+  background-color: #e7e7e7;
+  cursor: pointer;
+}
+
+.new {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  margin: 0;
+  background-color: #ffd502;
+  border: none;
+  font-family: "Cera Pro";
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 21px;
+  color: rgb(20, 20, 20);
+  cursor: pointer;
+}
+
+.card .img {
+  height: 200px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+}
+
+.card .godzilla {
+  margin-bottom: 20px;
+  width: 100px;
+  margin-top: 20px;
+}
+
+.card .dragon {
+  width: 150px;
+}
+
+.card .telescope{
+  height: 220px;
 }

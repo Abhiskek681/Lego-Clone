@@ -383,6 +383,70 @@ nav .black-friday:hover {
   width: 150px;
 }
 
-.card .telescope{
+.card .telescope {
   height: 220px;
+}
+
+.category {
+  height: fit-content;
+  width: 100%;
+  margin: 30px auto;
+  box-sizing: border-box;
+  max-width: 1190px;
+  text-align: center;
+}
+
+.category-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 1180px;
+  margin: 15px auto;
+  margin-top: 60px;
+}
+
+.cat-card {
+  height: fit-content;
+  padding: 5px 0px;
+  width: 90%;
+  text-align: center;
+}
+
+.category-cards .cat-card .img {
+  height: 280px;
+  width: 100%;
+}
+
+.category-cards .cat-card img {
+  height: 100%;
+  width: 100%;
+}
+
+.cat-card h1 {
+  font-family: "Cera Pro";
+  font-size: 35.4521px;
+  font-weight: 700;
+  line-height: 49.2104px;
+  color: rgb(20, 20, 20); 
+  cursor: pointer;
+}
+
+.cat-card button {
+  font-family: "Cera Pro";
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: rgb(20, 20, 20);
+  border-radius: 40px;
+  padding: 8px;
+  border: 1.5px solid black;
+  background-color: white;
+  width: 120px;
+}
+
+.cat-card button:hover{
+  background-color: rgb(88, 88, 88);
+  border: none;
+  color: white;
 }

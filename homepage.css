@@ -89,6 +89,7 @@ nav .black-friday {
   font-weight: 600;
   white-space: nowrap;
   margin-left: 10px;
+  cursor: pointer;
 }
 
 nav .black-friday:hover {
@@ -131,12 +132,21 @@ nav .black-friday:hover {
   height: 30px;
 }
 
+.sign-up a {
+  font-family: "Cera Pro";
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 21px;
+  color: rgb(20, 20, 20);
+  text-decoration: none;
+}
+
 .sign-up:hover {
   text-decoration: underline;
   cursor: pointer;
 }
 
-.shopping-bag{
+.shopping-bag {
   height: 18px;
 }
 
@@ -423,6 +433,10 @@ nav .black-friday:hover {
   padding: 5px 0px;
   width: 90%;
   text-align: center;
+}
+
+.cat-card a button{
+  cursor: pointer;
 }
 
 .category-cards .cat-card .img {
@@ -892,11 +906,15 @@ footer {
   margin-right: 20px;
 }
 
+.foot-icons2 .foot-icons {
+  display: flex;
+  gap: 20px;
+}
+
 .foot-icons2 .img {
   background: white;
   border-radius: 50%;
-  display: flex;
-  justify-content: center;
+  text-align: center;
 }
 
 .foot-icons2 img {
